@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "Something About Data Science.html",
+    "href": "Something About Data Science.html",
+    "title": "Something About Data Science",
+    "section": "",
+    "text": "In this portion of the document, I will be answering questions about data science.\n\n\nTo me, being a data scientist is about using data to drive a decision making process. A vast multitude of data has been collected, and will continue to be collected, on people, objects, etc. I believe that being a data scientist is about finding meaning in all of this vast data - finding the correct variables, summaries, etc to help answer business questions or drive a business decision.\n\n\n\nA statistician delivers good data, while a data scientist finds meaning within the data. If that is not a quote in a book somewhere, it probably should be.\nA statistician is concerned with:\n\nStudy Design\nConfidence Intervals\nHypothesis Testing\nSample Size compared to population size\nSample/Population distributions\n\nWhile a data scientist is more concerned about:\n\nAnswering a business question\nModeling with already collected data\nDetermining the correct variables to use\nCommunicating results to those who will make the decisions\n\n\n\n\nAt first, when starting my journey to getting my Master’s Degree, I believed that I would be more of a statistician. I knew data was everywhere, and being collected everywhere. While, I do believe that where the data comes in and how it is constructed is very important, I’ve decided that the use of the data to driven decisions is more valuable. There are data lakes every with data just ready to use. It doesn’t matter if it is collected randomly, because we’re collecting data on everyone, all of the time. Software and computing power/memory can now handle large sets of data, and handle it quickly. The software can randomly chose a sample from our data if we want to look at a smaller subset.\nIt is still very important that bias is removed as much as possible when data is collected, but with the ability to look at larger and larger datasets, the need for the smaller randomized samples seems to be dying away."
+  },
+  {
+    "objectID": "Something About Data Science.html#what-is-being-a-data-scientist-about",
+    "href": "Something About Data Science.html#what-is-being-a-data-scientist-about",
+    "title": "Something About Data Science",
+    "section": "",
+    "text": "To me, being a data scientist is about using data to drive a decision making process. A vast multitude of data has been collected, and will continue to be collected, on people, objects, etc. I believe that being a data scientist is about finding meaning in all of this vast data - finding the correct variables, summaries, etc to help answer business questions or drive a business decision."
+  },
+  {
+    "objectID": "Something About Data Science.html#difference-between-a-data-scientist-and-statistician",
+    "href": "Something About Data Science.html#difference-between-a-data-scientist-and-statistician",
+    "title": "Something About Data Science",
+    "section": "",
+    "text": "A statistician delivers good data, while a data scientist finds meaning within the data. If that is not a quote in a book somewhere, it probably should be.\nA statistician is concerned with:\n\nStudy Design\nConfidence Intervals\nHypothesis Testing\nSample Size compared to population size\nSample/Population distributions\n\nWhile a data scientist is more concerned about:\n\nAnswering a business question\nModeling with already collected data\nDetermining the correct variables to use\nCommunicating results to those who will make the decisions"
+  },
+  {
+    "objectID": "Something About Data Science.html#myself",
+    "href": "Something About Data Science.html#myself",
+    "title": "Something About Data Science",
+    "section": "",
+    "text": "At first, when starting my journey to getting my Master’s Degree, I believed that I would be more of a statistician. I knew data was everywhere, and being collected everywhere. While, I do believe that where the data comes in and how it is constructed is very important, I’ve decided that the use of the data to driven decisions is more valuable. There are data lakes every with data just ready to use. It doesn’t matter if it is collected randomly, because we’re collecting data on everyone, all of the time. Software and computing power/memory can now handle large sets of data, and handle it quickly. The software can randomly chose a sample from our data if we want to look at a smaller subset.\nIt is still very important that bias is removed as much as possible when data is collected, but with the ability to look at larger and larger datasets, the need for the smaller randomized samples seems to be dying away."
+  }
+]

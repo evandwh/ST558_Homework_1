@@ -1,0 +1,65 @@
+---
+title: "Something About Data Science"
+format: html
+editor: visual
+---
+
+# Part 1 - Data Science Question
+
+In this portion of the document, I will be answering questions about data science.
+
+## What is being a Data Scientist About?
+
+To me, being a data scientist is about using data to drive a decision making process. A vast multitude of data has been collected, and will continue to be collected, on people, objects, etc. I believe that being a data scientist is about finding meaning in all of this vast data - finding the correct variables, summaries, etc to help answer business questions or drive a business decision.
+
+## Difference Between a Data Scientist and Statistician
+
+A statistician delivers good data, while a data scientist finds meaning within the data. If that is not a quote in a book somewhere, it probably should be. 
+
+A statistician is concerned with:
+
+* Study Design
+* Confidence Intervals
+* Hypothesis Testing
+* Sample Size compared to population size
+* Sample/Population distributions
+
+While a data scientist is more concerned about:
+
+* Answering a business question
+* Modeling with already collected data
+* Determining the correct variables to use
+* Communicating results to those who will make the decisions
+
+## Myself?
+
+At first, when starting my journey to getting my Master's Degree, I believed that I would be more of a statistician. I knew data was everywhere, and being collected everywhere. While, I do believe that where the data comes in and how it is constructed is very important, I've decided that the use of the data to driven decisions is more valuable. There are data lakes every with data just ready to use. It doesn't matter if it is collected randomly, because we're collecting data on everyone, all of the time. Software and computing power/memory can now handle large sets of data, and handle it quickly. The software can randomly chose a sample from our data if we want to look at a smaller subset.
+
+It is still very important that bias is removed as much as possible when data is collected, but with the ability to look at larger and larger datasets, the need for the smaller randomized samples seems to be dying away.
+
+
+# Part 2 - Running R Code
+
+Here, we want to look at the density of the Petal Width of our iris data.
+
+```{r}
+y <- density(iris$Petal.Width)
+
+class(y)
+typeof(y)
+str(y)
+```
+Density is it's own class. This particular data is a list type with 8 different items.
+
+* x - 512 observations divided into approximately equal sections?
+* y - estimated density for each of the values on x
+* bw - bandwidth. Not sure if this is adjustable at all. Controls the curvature?
+* n - 150 observations used to create the chart
+* has.na - FALSE means we did not have any na values in our dataset
+
+```{r}
+#| echo: false
+
+plot(y)
+```
+You can see that the graph is bimoal, with a wider peak around 1.5.
